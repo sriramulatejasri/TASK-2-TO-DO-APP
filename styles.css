@@ -1,0 +1,64 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #bbede7, grey);
+    color: #fff;
+    text-align: center;
+}
+
+.auth-container, .home-container {
+    max-width: 400px;
+    margin: 100px auto;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input {
+    background: #eee;
+    color: #333;
+}
+
+button {
+    background-color: #68d013;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #99d1eb;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: rgba(255,255,255,0.2);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.task-buttons button {
+    margin: 5px;
+   
+    background-color:red;
+}
+
+.task-buttons button:hover {
+    background-color: skyblue;
+}
